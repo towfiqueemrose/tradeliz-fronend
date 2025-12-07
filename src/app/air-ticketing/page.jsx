@@ -3,7 +3,7 @@ export default function AirTicketsPage() {
     const services = [
       {
         title: "Single Journey Tickets",
-        description: "One-way fbolds to your desired destination with flexible date options",
+        description: "One-way flight to your desired destination with flexible date options",
         features: [
           "Best prices for one-way travel",
           "Flexible date selection",
@@ -16,7 +16,7 @@ export default function AirTicketsPage() {
       },
       {
         title: "Return Tickets",
-        description: "Round-trip fbolds with convenient return dates and competitive pricing",
+        description: "Round-trip flight with convenient return dates and competitive pricing",
         features: [
           "Special round-trip discounts",
           "Flexible return date changes",
@@ -35,7 +35,7 @@ export default function AirTicketsPage() {
           "Customized travel routing",
           "Stopover options available",
           "Optimized travel time",
-          "Single booking for all fbolds"
+          "Single booking for all flight"
         ],
         icon: "🌍",
         color: "purple"
@@ -79,7 +79,7 @@ export default function AirTicketsPage() {
       },
       {
         step: "2",
-        title: "Choose Your Fbold",
+        title: "Choose Your Flight",
         description: "Select from various airlines, timings, and price points that suit your needs."
       },
       {
@@ -138,8 +138,8 @@ export default function AirTicketsPage() {
                 Air Ticket Booking Services
               </h1>
               <h4 className="text-lg md:text-xl text-gray-300 text-center leading-relaxed">
-                Book domestic and international fbolds with the best prices. 
-                Single journey, return tickets, and multi-city fbolds with expert consultation.
+                Book domestic and international flight with the best prices. 
+                Single journey, return tickets, and multi-city flight with expert consultation.
               </h4>
             </div>
           </div>
